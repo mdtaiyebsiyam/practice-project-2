@@ -1,4 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 .work-sans-font {
   font-family: "Work Sans", sans-serif;
   font-optical-sizing: auto;
+}
+
+/* shared styles */
+.display-flex {
+  display: flex;
+}
+.btn {
+  background-color: #e02c6d;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 41px;
+}
+/* header styles */
+.navbar {
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 120px;
+}
+.navbar h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #3a3a3a;
+}
+.nav-link {
+  list-style: none;
+  gap: 34px;
+  text-decoration: none;
+  color: #3a3a3a;
+  font-size: 1rem;
+  font-weight: semi-bold;
+}
+.nav-link a:hover {
+  color: black;
+}
+.header-content {
+  justify-content: space-between;
+}
+.header-text {
+  padding-left: 120px;
+  text-align: left;
+}
+.header-text h1 {
+  font-size: 3.1rem;
+  font-weight: bold;
+  color: #3a3a3a;
+  margin-bottom: 16px;
+}
+.header-text p {
+  font-size: 1rem;
+  color: #3a3a3a;
+  margin-bottom: 20px;
+}
+.header-image img {
+  background: url(../images/Circle\ design.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+  padding-right: 165px;
+  max-width: 500px;
+  background-position: left;
+  background-size: contain;
+}
+.header-footer {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 50px;
+  margin: 50px 165px;
+  padding: 36px 62px;
+  box-shadow: 0px 0px 2px 0px #3a3a3a1c;
+}
+
+@media screen and (max-width: 576px) {
+  .navbar,
+  .nav-link {
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+  }
+  .header-content {
+    flex-direction: column-reverse;
+  }
+  .header-image {
+    max-width: 100%;
+    padding: 25px 25px;
+  }
+  .header-text {
+    text-align: center;
+    gap: 25px;
+    align-items: center;
+    padding: 20px 20px;
+  }
+  .header-text h1 {
+    font-size: 2rem;
+  }
+  .header-footer {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin: 0 20px;
+  }
 }
